@@ -1,0 +1,86 @@
+.about{
+    background-color: var(--color-gray-0);
+}
+.page__header{
+    background: url(../assets/hero__img/con.jpg)center center/cover;
+}
+
+.about__container{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 8rem;
+    padding: 3rem 0;
+    margin-bottom: 5rem;
+}
+.about__img{
+    height: 25rem;
+    border-radius: 7rem;
+    overflow: hidden;
+    box-shadow: 0 1.5rem 0 var(--color-gray-100);
+    transition: var(--transition);
+}
+.about__img:hover{
+    box-shadow: none;
+}
+
+.about__text h2 span{
+    color: var(--secondary-color);
+}
+.about__text p{
+    margin-top: 1rem;
+}
+
+.team{
+    background: var(--color-gray-0);
+    padding: 8rem 0;
+}
+.team h2, .team__desc{
+    text-align: center;
+}
+
+.team__members{
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+    gap: 5rem;
+}
+.team__list{
+    background: var(--color-gray-0);
+    border-radius: var(--radius-6);
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 1rem var(--color-gray-100);
+    transition: var(--transition);
+}
+.team__list:hover{
+    box-shadow: 0 -1rem var(--color-gray-100);
+}
+.member__img{
+    height: 25rem;
+    border-radius: var(--radius-6);
+    overflow: hidden;
+
+}
+.team__member h4{
+    margin: 1.5rem 0 0.3rem;
+}
+.team__member p{
+    padding-bottom: 1.5rem;
+}
+
+@media screen and (max-width: 600px){
+    .about__container{
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    .about__img{
+        border-radius: var(--radius-6);
+        margin-bottom: .5rem;
+        box-shadow: none;
+    }
+    .team__members{
+        gap: 2.4rem;
+        width: 80%;
+        margin-inline: auto;
+    }
+}

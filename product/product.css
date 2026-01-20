@@ -1,0 +1,124 @@
+.page__header{
+    background: url(../assets/hero__img/55316.jpg)center center/cover;
+}
+
+.services{
+    margin: 4rem 0;
+}
+
+.services__menu{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem,1fr));
+    gap: 1.5rem;
+}
+
+.service{
+ background: var(--color-gray-0) ;   
+ display: flex;
+ text-align: left;
+ color: var(--color-gray-700);
+ border-radius: var(--radius-4);
+ overflow: hidden;
+}
+
+.service.active{
+    background-color: var(--color-gray-900);
+    box-shadow: 0 0.7rem 0 var(--secondary-color);
+    color: var(--color-gray-0);
+}
+.service__image{
+    height: 100%;
+    width: 12rem ;
+}
+.service__info{
+    padding: 1rem;
+}
+.service__info h4{
+    color: var(--secondary-color);
+}
+
+.service__info p{
+    font-size: 0.85rem;
+    margin: 0.8rem 0 1.3rem;
+}
+.service__info small{
+    display: block;
+    font-size: 0.7rem;
+    color: var(--secondary-color);
+    transition: var(--transition);
+}
+.service:hover small{
+    letter-spacing: 2px;
+}
+
+.serviceDetails{
+    margin-bottom: 6rem;
+}   
+.serviceDetail__container{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 3rem;
+    animation: identifier 2s ease forwards;
+}
+@keyframes identifier{
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+.serviceDetail__left > p{
+    margin: 0.5rem 0 2rem;
+}
+.serviceDetail__images{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+.serviceDetail__images > div{
+    max-height: 400px;
+    border-radius: 3rem;
+    overflow: hidden;
+}
+.serviceDetail__left article{
+    background-color: var(--color-gray-0);
+    padding: 2rem;
+    border-radius: var(--radius-4);
+    margin-bottom: 1rem;
+}
+.serviceDetail__left article > h5{
+    margin-bottom: 0.65rem;
+}
+
+.serviceDetail__right{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: fit-content ;
+}
+.serviceDetail__right article{
+    background-color: var(--color-gray-0);
+    padding: 1.5rem;
+    border-radius: var(--radius-5);
+}
+.serviceDetail__right div{
+    margin-top: 1.5rem;
+}
+.serviceDetail__right div p{
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+}
+
+@media screen and (max-width: 600px){
+    .serviceDetail__container{
+        grid-template-columns: 1fr;
+    }
+    .serviceDetail__images{
+        grid-template-columns: 1fr;
+    }
+    .serviceDetail__images div {
+        max-height: 350px;
+    }
+}

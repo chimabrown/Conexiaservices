@@ -1,0 +1,67 @@
+.page__header{
+    background: url(../assets/hero__img/7216.jpg)center center/cover;
+}
+
+.faqs{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 50vw;
+    margin-bottom: 7rem;
+}
+.faq{
+    background-color: var(--color-gray-0);
+    width: 100%;
+    cursor: pointer;
+    align-self: flex-start;
+    border-radius: var(--radius-3);
+    transition: var(--transition);
+}
+.faq__head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+}
+.faq__head i{
+    font-size: 1.5rem;
+}
+.faq p{
+    padding: 1rem 2rem;
+    border-top: 2px solid var(--color-gray-50);
+    display: none;
+}
+.faq.show{
+    background-color: var(--primary-color);
+    color: #fff;;
+}
+.faq.show h5{
+    color: #fff;
+}
+.faq.show p{
+    display: block;
+}
+.faqs a{
+    align-self: center;
+    margin-top: 3rem;
+}
+
+
+
+
+
+
+
+
+@media screen and (max-width: 600px){
+    .faqs{
+        width: var(--container-w-md);
+        margin: 4rem auto;
+    }
+}
+
+@media (min-width: 780px) and (max-width: 601px){
+    .faqs{
+        width: var(--container-w-lg);
+    }
+}

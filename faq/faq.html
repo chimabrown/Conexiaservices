@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQS - Conexia Services | Africa no 1 connector company.</title>
+    
+    <!-- ICONSOUT CDN -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <!-- SWIPER CSS -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+
+
+
+    <!-- CUSTOM STYLE -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="./faq.css">
+    <link rel="shortcut icon" href="../assets/cone1.png" type="image/x-icon">
+
+
+    <!-- Media Query Stylesheet for small screens -->
+    <link rel="stylesheet" media="screen and (max-width : 600px)" href="mobile-index.css" />
+
+</head>
+<body>
+    <nav>
+        <div class="container nav__container">
+            <a href="index.html" class="nav__logo">CONEXIA</a>
+            <div class="nav__content">
+                <menu class="nav__menu">
+                    <a href="../index.html" >Home</a>
+                    <a href="../about/about.html" >About</a>
+                    <a href="../product/product.html">Services</a>
+                    <a href="../gallery/gallery.html" >Gallery</a>
+                    <a href="../contact/contact.html">Contact</a>
+                    <a href="./faq/faq.html" class="active">FAQS</a>
+                </menu>
+                <button class="theme__btn"><i class="uil uil-moon"></i></button>
+                <button class="nav__menu-open"><i class="uil uil-bars"></i></button>
+                <button class="nav__menu-close"><i class="uil uil-multiply"></i></button>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ===================== Page Header ========================= -->
+    <section class="page__header">
+        <div class="page__header-content">
+            <h2 class="page__header-title">Frequently asked questions</h2>
+            <p class="page__header-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio id enim eius?</p>
+        </div>
+    </section>
+
+    <!-- ============================= FAQ SECTION ======================== -->
+    
+    <menu class="container faqs">
+        <article class="faq">
+            <div class="faq__head">
+                <h5>Will you deliver document/receipt outside of lagos?</h5>
+                <i class="uil uil-angle-down"></i>
+            </div>
+            <p class="faq__ans">
+                Yes, once you make your payment, all neccessary document will be delivered to you. Nb: This attracts extra charges.
+            </p>
+        </article>
+        <article class="faq">
+            <div class="faq__head">
+                <h5>Is it compulsory to register before I can request a service?</h5>
+                <i class="uil uil-angle-down"></i>
+            </div>
+            <p class="faq__ans">Yes it is very compulsory. This is because Lorem ipsum dolor sit amet consectetur, adipisicing elit. Corrupti nesciunt labore, suscipit, molestiae cum ullam blanditiis consequuntur fuga molestias, modi maiores distinctio consectetur.</p>
+        </article>
+        <article class="faq">
+            <div class="faq__head">
+                <h5>Will you deliver document/receipt outside of lagos?</h5>
+                <i class="uil uil-angle-down"></i>
+            </div>
+            <p class="faq__ans">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat laborum sed accusantium id reiciendis, deserunt labore dolores ullam, debitis ipsa maiores similique natus cumque dolorem dolore ex aspernatur dolorum sequi.</p>
+        </article>
+        <article class="faq">
+            <div class="faq__head">
+                <h5>Will you deliver document/receipt outside of lagos?</h5>
+                <i class="uil uil-angle-down"></i>
+            </div>
+            <p class="faq__ans">Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae obcaecati unde quo ratione totam aliquam rerum provident magni accusantium veniam.</p>
+        </article>
+
+        <a href="mailto:conexiaservices@gmail.com" class="btn primary" target="_blank">Have more questions? Ask Us directly!</a>
+    </menu>
+
+
+
+    <!-- ============================= FOOTER ========================= -->
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <menu class="footer__menu">
+                <a href="#">Privacy</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Other Interest</a>
+            </menu>
+            <menu class="footer__socials">
+                <a href="#" target="_blank"><i class="uil uil-facebook-f"></i></a>
+                <a href="#" target="_blank">
+                    <i class="uil uil-twitter"></i>
+                </a>
+                <a href="#" target="_blank">
+                    <i class="uil uil-instagram"></i>
+                </a>
+                <a href="#" target="_blank">
+                    <i class="uil uil-linkedin"></i>
+                </a>
+            </menu>
+            
+        </div>
+        <small class="footer__copyright">
+                &copy; 2025 Conexia Services. All rights reserved
+            </small>
+    </footer>
+
+    
+    <script src="../main.js"></script>
+    <script>
+
+        const faqs = document.querySelectorAll(".faq");
+
+        faqs.forEach(faq => {
+            faq.addEventListener("click", () => {
+                faq.classList.toggle('show');
+                if(faq.classList.contains("show")){
+                    faq.querySelector("i").className = "uil uil-angle-up";
+                }
+                else{
+                    faq.querySelector("i").className = "uil uil-angle-down";
+                }
+            });
+        });
+        // faqs.forEach(faq => {
+        //     faq.addEventListener("click", () => {
+        //         faqs.forEach(item => {
+        //             item.classList.remove("show");
+        //         })
+        //         faq.classList.add("show");
+        //     })
+        // });
+
+        // const faqs = document.querySelectorAll(".faq");
+        // faqs.forEach(faq => {
+        //     faq.addEventListener("click",()=> {
+        //         faq.classList.toggle('show')
+        //     });
+        // });
+    </script>
+</body>
+</html>

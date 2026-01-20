@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Conexia Services | Africa no 1 connector company.</title>
+    
+    <!-- ICONSOUT CDN -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <!-- SWIPER CSS -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+
+
+
+    <!-- CUSTOM STYLE -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="shortcut icon" href="../assets/cone1.png" type="image/x-icon">
+
+
+    <!-- Media Query Stylesheet for small screens -->
+    <link rel="stylesheet" media="screen and (max-width : 600px)" href="mobile-index.css" />
+
+</head>
+<body>
+    <nav>
+        <div class="container nav__container">
+            <a href="index.html" class="nav__logo">CONEXIA</a>
+            <div class="nav__content">
+                <menu class="nav__menu">
+                    <a href="../index.html" >Home</a>
+                    <a href="../about/about.html" >About</a>
+                    <a href="../product/product.html">Services</a>
+                    <a href="../gallery/gallery.html" class="active">Gallery</a>
+                    <a href="../contact/contact.html">Contact</a>
+                    <a href="../faq/faq.html">FAQS</a>
+                </menu>
+                <button class="theme__btn"><i class="uil uil-moon"></i></button>
+                <button class="nav__menu-open"><i class="uil uil-bars"></i></button>
+                <button class="nav__menu-close"><i class="uil uil-multiply"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================== PAGE HEADER ========================= -->
+    <header class="page__header">
+        <div class="page__header-content">
+            <h2 class="page__header-title">Our Gallery</h2>
+            <p class="page__header-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus incidunt officia laudantium facilis, libero illum.</p>
+        </div>
+    </header>
+
+
+    <!-- ======================= GALLERY ======================= -->
+
+    <section class="gallery">
+        <div class="container gallery__container">
+            <menu class="gallery__filters">
+                <button type="button" data-filter="all" class="active">All</button>
+                <button type="button" data-filter=".trainings">Coperate trainings</button>
+                <button type="button" data-filter=".branding">Site inspection</button>
+                <button type="button" data-filter=".properties">Seminars</button>
+            </menu>
+            <ul class="gallery__images">
+                <li class="mix trainings" data-order="1"><img src="../assets/88844.jpg" alt=""></li>
+                <li class="mix branding" data-order="2"><img src="../assets/hero__img/marketing-img.jpg" alt=""></li>
+                <li class="mix properties" data-order="3"><img src="../assets/hero__img/2149004873.jpg" alt=""></li>
+                <li class="mix properties" data-order="4"><img src="../assets/hero__img/trainings.jpg" alt=""></li>
+                <li class="mix trainings" data-order="5"><img src="../assets/hero__img/consulting-img.jpg" alt=""></li>
+                <li class="mix branding" data-order="6"><img src="../assets/88844.jpg" alt=""></li>
+                <li class="mix trainings" data-order="7"><img src="../assets/teams/chike.jpeg" alt=""></li>
+                <li class="mix trainings" data-order="8"><img src="../assets/hero__img/marketing.jpg" alt=""></li>
+                <li class="mix branding" data-order="9"><img src="../assets/hero__img/about.jpg" alt=""></li>
+                <li class="mix properties" data-order="10"><img src="../assets/88844.jpg" alt=""></li>
+                <li class="mix trainings" data-order="11"><img src="../assets/hero__img/92787.jpg" alt=""></li>
+                <li class="mix branding" data-order="12"><img src="../assets/88844.jpg" alt=""></li>
+                <li class="mix properties" data-order="13"><img src="../assets/hero__img/2149004873.jpg" alt=""></li>
+                <li class="mix branding" data-order="14"><img src="../assets/88844.jpg" alt=""></li>
+                <li class="mix trainings" data-order="15"><img src="../assets/hero__img/2148747949.jpg" alt=""></li>
+                <li class="mix properties" data-order="16"><img src="../assets/hero__img/2148422319.jpg" alt=""></li>
+                <li class="mix branding" data-order="17"><img src="../assets/hero__img/18973.jpg" alt=""></li>
+            </ul>
+        </div>
+    </section>
+
+
+
+
+
+         <!-- ============================= FOOTER ========================= -->
+
+         <footer class="footer">
+            <div class="container footer__container">
+                <menu class="footer__menu">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms and Conditions</a>
+                    <a href="#">Other Interest</a>
+                </menu>
+                <menu class="footer__socials">
+                    <a href="#" target="_blank"><i class="uil uil-facebook-f"></i></a>
+                    <a href="#" target="_blank">
+                        <i class="uil uil-twitter"></i>
+                    </a>
+                    <a href="#" target="_blank">
+                        <i class="uil uil-instagram"></i>
+                    </a>
+                    <a href="#" target="_blank">
+                        <i class="uil uil-linkedin"></i>
+                    </a>
+                </menu>
+                
+            </div>
+            <small class="footer__copyright">
+                    &copy; 2025 Conexia Services. All rights reserved
+                </small>
+        </footer>
+    
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mixitup/3.3.1/mixitup.min.js" integrity="sha512-nKZDK+ztK6Ug+2B6DZx+QtgeyAmo9YThZob8O3xgjqhw2IVQdAITFasl/jqbyDwclMkLXFOZRiytnUrXk/PM6A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script>
+            let containerEl = document.querySelector('.gallery__images');
+            var mixer = mixitup(containerEl, {
+                selectors: {
+                    target: '.mix'
+                },
+                animation: {
+                    duration: 300
+                }
+        });
+        </script>
+        <script src="../main.js"></script>
+</body>
+</html>

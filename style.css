@@ -1,0 +1,415 @@
+/* Style for general website pages */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --primary-color: #001BB7;
+    --primary-color-variant: #0046FF;
+    --secondary-color: #FF8040;
+    --secondary-color-variant: #F5F1DC;
+    --color-gray-0: #f3f6f7;
+    --color-gray-50: #d6e1e6;
+    --color-gray-100: #bdcdd4;
+    --color-gray-200: #a0b2b9;
+    --color-gray-300: #8ea3ac;
+    --color-gray-400: #7a8b93;
+    --color-gray-500: #5a6d75;
+    --color-gray-600: #3f4d53;
+    --color-gray-700: #2a3429;
+    --color-gray-800: #182023;
+    --color-gray-900: #080b0c;
+    --color-danger: #f70f0f;
+    --color-success: #0dbf1f;
+    --color-info: #ffcd56; 
+    --color-purple: rgb(166,27,191);
+
+    --transition: all 300ms ease;
+
+    --radius-1: 0.4rem;
+    --radius-2: 0.8rem;
+    --radius-3: 1.2rem;
+    --radius-4: 1.6rem;
+    --radius-5: 2rem;
+    --radius-6: 4rem;
+
+
+    --container-w-lg: 84%;
+    --container-w-md: 92%;
+}
+
+/* Remove default styles */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 0;
+    border: none;
+    background: transparent;
+    text-decoration: none;
+    list-style: none;
+    user-select: none; /* For users not to be able to select text */
+}
+html{
+    font-size: 14px;
+}
+body{
+    font-family: Montserrat, "sans-serif";
+    color: var(--color-gray-600);
+    line-height: 1.6;
+    background: var(--color-gray-50);
+    font-weight: 500;
+}
+
+
+.dark{
+    --color-gray-0 : #080b0c;
+    --color-gray-50: #182023;
+    --color-gray-100: #2a3439;
+    --color-gray-200: #33414f;
+    --color-gray-300: #576471;
+    --color-gray-400: #707d8b;
+    --color-gray-500: #8e9cac;
+    --color-gray-600: #a6acb1;
+    --color-gray-700: #c8ccd2;
+    --color-gray-800: #e7e6ed;
+    --color-gray-900: #f9fbfc;
+    
+}
+
+.container{
+    width: var(--container-w-lg);
+    margin-inline: auto; /* margin on the left and right. The element should be centered*/
+}
+a{
+    color: var(--color-gray-900);
+    transition: var(--transition);
+}
+img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+h1,h2,h3,h4,h5,h6{
+    color: var(--color-gray-900);
+    font-weight: 800;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+h1{
+    font-size: 2.8rem;
+}
+
+h2{
+    font-size: 1.8rem;
+}
+h3{
+    font-size: 1.1rem;
+}
+h4{
+    font-size: 0.92rem;
+}
+h5{
+    font-size: 0.86rem;
+}
+h6{
+    font-size: 0.7rem;
+}
+
+button{
+    cursor: pointer;
+    transition: var(--transition);
+}
+.btn{
+    display: inline-block;
+    width: fit-content;
+    padding: 1.3rem 2.5rem;
+    background: var(--color-gray-0);
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: var(--radius-3);
+    box-shadow: 0 0.5rem 0 var(--color-gray-100);
+}
+
+.btn.primary{
+    background: var(--primary-color-variant);
+    color: var(--color-gray-0) ;
+}
+.btn:hover{
+    background: var(--color-gray-900);
+    color: var(--color-gray-0);
+    box-shadow: none;
+}
+
+/* =========================== NAVBAR =========================== */
+
+nav{
+    background: var(--secondary-color);
+    box-shadow: 0 0.7rem 0 rgba(0,0,0,0.1);
+    min-width: 100vw;
+    height: 4rem;
+    display: grid;
+    place-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2;
+
+}
+
+body.dark nav{
+    box-shadow: 0 0.5rem 0 rgba(255,255,255,0.1);
+}
+
+.nav__container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav__content{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+.nav__menu{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+.nav__menu-close,.nav__menu-open{
+    font-size: 2rem;
+    color: var(--color-gray-0);
+    display: none;
+}
+nav a{
+    color: var(--color-gray-0);
+}
+.nav__logo{
+    font-weight: 800;
+    font-size: 1.5rem;
+}
+
+nav a:hover{
+    color: var(--primary-color);
+}
+nav a.active{
+    color: var(--primary-color);
+}
+.theme__btn{
+    color: var(--color-gray-0);
+    font-size: 1.5rem;
+}
+.theme__btn:hover{
+    color: var(--primary-color-variant)
+}
+
+
+/* ================================== PAGE HEADER ============================== */
+.page__header{
+    height: 15rem;
+    background: url(./assets/302846916_4cc0a828-7b1e-4c26-9936-d145f9a7c5f1.jpg)center center/cover;
+    display: grid;
+    place-items: center;
+    margin: 4rem 0;
+    position: relative;
+}
+.page__header::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #0d0e0f;
+    opacity: 0.7;
+}
+.page__header-content{
+    width: 50%;
+    text-align: center;
+    z-index: 1;
+}
+.page__header-content *{
+    color: var(--color-gray-0);
+}
+.page__header-title{
+    margin-bottom: 0.7rem;
+}
+
+
+
+
+/* ============================= FOOTER ======================== */
+
+footer{
+    border-top: .5rem solid var(--color-gray-0);
+}
+footer *{
+    color: var(--color-gray-900);
+}
+.footer__container{
+    padding: 5rem 0 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+}
+.footer__menu, .footer__socials{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.footer__socials a{
+    background: var(--color-gray-0);
+    height: 3rem;
+    aspect-ratio: 1/1;
+    border-radius:var(--radius-3);
+    display: grid;
+    place-items: center; 
+}
+
+.footer__socials a i{
+    font-size: 1.2rem;
+    color: var(--color-gray-900);
+}
+.footer__copyright{
+    text-align: center;
+    display: block;
+    padding: 1.5rem;
+    border-top: 4px solid var(--color-gray-300);
+}
+
+ /* page header */
+ .page__header{
+    height: 20rem;
+}
+.page__header-content{
+    width: var(--container-w-md);
+    /* color: var(--color-gray-0); */
+}
+.page__header-content *{
+    color: white;
+}
+ 
+
+
+
+/* ============================= MEDIA QUERIES (Small Screens)======================== */
+
+@media screen and (max-width: 600px){
+    h1{
+        font-size: 2rem;
+    }
+    
+    h2{
+        font-size: 1.4rem;
+    }
+    h3{
+        font-size: 1rem;
+    }
+    h4{
+        font-size: 0.7rem;
+    }
+    h5{
+        font-size: 0.5rem;
+    }
+    h6{
+        font-size: 0.4rem;
+    }
+
+    .btn{
+        padding: 1.5rem;
+        font-size: 0.8rem;
+    }
+    .container{
+        width: var(--container-w-md);
+    }
+    .nav__content{
+        gap: 3rem;
+    }
+   
+    .nav__menu{
+        position: fixed;
+        top: 4rem;
+        right: 1%;
+        flex-direction: column;
+        gap: 0;
+        width: 16rem; 
+        display: none;
+        perspective: 200px;
+        
+         
+        /* border: 5px solid red; */
+        
+    }
+    .nav__menu a{
+    background: linear-gradient(var(--color-gray-800), var(--color-gray-700));
+    color: var(--color-gray-0);
+    height: 4rem;
+    display: grid;
+    place-items: center;
+    width: 100%;
+    box-shadow: -2rem 4rem 3rem rgba(0, 0, 0, 0.2);
+    animation: navBarAnime 300ms ease forwards;
+    border-top: .07rem solid var(--color-gray-200);
+    transform: rotateX(90deg);
+    opacity: 0;
+    /* transform: rotateY(180deg); */
+    /* transform-origin: top; */
+    }
+    .nav__menu a:nth-child(2){
+        animation-delay: 300ms;
+    }
+    .nav__menu a:nth-child(3){
+        animation-delay: 550ms;
+    }
+    .nav__menu a:nth-child(4){
+        animation-delay: 750ms;
+    }
+    .nav__menu a:nth-child(5){
+        animation-delay: 900ms;
+    }
+    .nav__menu a:nth-child(6){
+        animation-delay: 1050ms;
+    }
+
+   
+
+
+
+
+    /* navBarAnime Animation */
+    @keyframes navBarAnime {
+        to {
+            transform: rotateX(0deg);
+            animation-delay: 350ms;
+            opacity: 1;
+        }
+    }
+
+    .nav__menu a.active{
+        background: var(--secondary-color);
+        color: var(--color-gray-0);
+    }
+
+   .nav__menu-open{
+        display: inline-block;
+    }
+
+    .footer__container{
+        display: flex;
+        flex-direction: column;
+        gap: 5rem;
+    }
+    .footer__menu{
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .footer__socials{
+        flex-direction: row;
+        gap: 2rem;
+        justify-content: center;
+    }
+}

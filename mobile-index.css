@@ -1,0 +1,65 @@
+section{
+    padding: 7rem 0;;
+}
+.hero{
+    padding-top: 8.5rem;
+}
+.hero__content{
+    width: 100%;
+}
+
+.hero__images{
+    /* display: grid; */
+    grid-template-columns: 1fr 1fr ;
+    gap: 1rem;
+    margin-top: 3.5rem;
+}
+.hero__img{
+    border-radius: var(--radius-5);
+    width: 100%;
+    box-shadow: none;
+}
+.hero__img:nth-child(1),.hero__img:nth-child(3),
+.hero__img:nth-child(5){
+    display: none;
+}
+.hero__cta{
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+.about__container{
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+.about__left{
+    border-radius: 3rem;
+    box-shadow: none;
+}
+.ourServices__list{
+    width: 80%;
+    margin-inline: auto;
+}
+
+.whyUs__container{
+    grid-template-columns: 1fr;
+}
+.whyUs__right{
+    grid-template-columns: 1fr;
+    width: 80%;
+    margin-inline: auto;
+}
+.ourProcess__list{
+    grid-template-columns: 1fr;
+}
+.property__buttons{
+    flex-direction: column;
+    /* width: 3rem; */
+}
+.property tr{
+    display: flex;
+    flex-direction: column;
+}
+
+.property th, .property td{
+    padding: 0.7rem;
+}
