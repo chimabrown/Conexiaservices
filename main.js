@@ -1,6 +1,3 @@
-// INITIALIZE ANIMATION
-AOS.init();
-
 const navMenu = document.querySelector(".nav__menu");
 const closeButton = document.querySelector(".nav__menu-close")
 const openButton = document.querySelector(".nav__menu-open");
@@ -44,7 +41,10 @@ window.addEventListener("load", () => {
         document.body.className = "";
         themeBtn.innerHTML = `<i class="uil uil-moon"></i>`
     }
-})
+});
+
+// INITIALIZE ANIMATION
+AOS.init();
 
 
 // showAns.addEventListener("click", ()=>{
